@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { useState, useEffect } from 'react';
-import { DataGrid, GridColDef, gridColumnLookupSelector, gridTabIndexColumnHeaderSelector } from '@mui/x-data-grid';
+import { DataGrid, gridColumnLookupSelector, gridTabIndexColumnHeaderSelector } from '@mui/x-data-grid';
 import SoccerLineUp from 'react-soccer-lineup'
 
 import { styled } from '@mui/material/styles';
